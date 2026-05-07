@@ -1,0 +1,96 @@
+.favorites-container {
+    flex: 1;
+    padding: 24px;
+    overflow-y: auto;
+}
+
+.favorites-titol {
+    font-size: 1.5rem;
+    color: #c8102e;
+    margin: 0 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0d0d0;
+}
+
+.sense-preferides {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+    color: #aaa;
+    gap: 12px;
+    text-align: center;
+}
+
+.icona-gran {
+    font-size: 4rem;
+}
+
+.sense-preferides p {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.preferides-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.preferida-card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+    transition: box-shadow 0.2s;
+}
+
+.preferida-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.13);
+}
+
+.preferida-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.fira-nom {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #222;
+    margin: 0 0 4px 0;
+}
+
+.fira-dada {
+    font-size: 0.85rem;
+    color: #555;
+    margin: 0;
+}
+
+.btn-eliminar {
+    padding: 8px 14px;
+    border: 2px solid #c8102e;
+    border-radius: 20px;
+    background-color: white;
+    color: #c8102e;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: background-color 0.15s, color 0.15s;
+    align-self: flex-start;
+}
+
+.btn-eliminar:hover {
+    background-color: #c8102e;
+    color: white;
+}

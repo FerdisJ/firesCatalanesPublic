@@ -1,0 +1,6 @@
+services:
+  fires-catalanes:
+    image: ${DOCKER_USERNAME}/fires-catalanes:latest
+    ports:
+      - "55555:80"
+    restart: always

@@ -1,0 +1,9 @@
+<div class="regions-container">
+    <h2 class="regions-title">Comarques</h2>
+    <ul class="regions-list">
+        <li *ngFor="let region of regions" class="region-item" [class.activa]="region === regionActiva"
+            (click)="seleccionar(region)">
+            {{ region }}
+        </li>
+    </ul>
+</div>

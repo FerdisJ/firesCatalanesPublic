@@ -1,0 +1,105 @@
+.fires-container {
+    flex: 1;
+    padding: 24px;
+    overflow-y: auto;
+}
+
+.missatge-inicial {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+    color: #aaa;
+    gap: 12px;
+}
+
+.icona-gran {
+    font-size: 4rem;
+}
+
+.missatge-inicial p {
+    font-size: 1.1rem;
+}
+
+.fires-titol {
+    font-size: 1.5rem;
+    color: #c8102e;
+    margin: 0 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0d0d0;
+}
+
+.sense-fires {
+    color: #888;
+    font-style: italic;
+}
+
+.fires-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.fira-card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+    transition: box-shadow 0.2s;
+}
+
+.fira-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.13);
+}
+
+.fira-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.fira-nom {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #222;
+    margin: 0 0 4px 0;
+}
+
+.fira-municipi,
+.fira-data,
+.fira-organitzador {
+    font-size: 0.85rem;
+    color: #555;
+    margin: 0;
+}
+
+.btn-preferida {
+    padding: 8px 14px;
+    border: 2px solid #c8102e;
+    border-radius: 20px;
+    background-color: white;
+    color: #c8102e;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: background-color 0.15s, color 0.15s;
+    align-self: flex-start;
+}
+
+.btn-preferida:hover {
+    background-color: #ffe5e5;
+}
+
+.btn-preferida.activa {
+    background-color: #c8102e;
+    color: white;
+}

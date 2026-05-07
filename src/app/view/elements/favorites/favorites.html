@@ -1,0 +1,24 @@
+<div class="favorites-container">
+    <h2 class="favorites-titol">Fires Preferides</h2>
+
+    <div *ngIf="preferides.length === 0" class="sense-preferides">
+        <span class="icona-gran"></span>
+        <p>Encara no tens cap fira preferida.</p>
+        <p>Ves a <strong>Comarques</strong> i afegeix-ne alguna!</p>
+    </div>
+
+    <ul *ngIf="preferides.length > 0" class="preferides-list">
+        <li *ngFor="let fira of preferides" class="preferida-card">
+            <div class="preferida-info">
+                <h3 class="fira-nom">{{ fira.activityName }}</h3>
+                <p class="fira-dada">{{ fira.municipalityName }} — {{ fira.regionName }}</p>
+                <p class="fira-dada">{{ formatarData(fira.date) }}</p>
+                <p class="fira-dada">{{ fira.organizerName }}</p>
+                <p class="fira-dada">{{ fira.organizerPhone }}</p>
+            </div>
+            <button class="btn-eliminar" (click)="eliminar(fira)">
+                Eliminar
+            </button>
+        </li>
+    </ul>
+</div>

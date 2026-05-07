@@ -1,0 +1,43 @@
+.regions-container {
+    width: 220px;
+    min-width: 220px;
+    background-color: #f9f9f9;
+    border-right: 2px solid #e0e0e0;
+    padding: 16px 0;
+    height: 100%;
+}
+
+.regions-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0 16px 12px 16px;
+    margin: 0;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.regions-list {
+    list-style: none;
+    margin: 0;
+    padding: 8px 0;
+}
+
+.region-item {
+    padding: 12px 16px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: #333;
+    transition: background-color 0.15s;
+}
+
+.region-item:hover {
+    background-color: #ffe5e5;
+}
+
+.region-item.activa {
+    background-color: #c8102e;
+    color: white;
+    font-weight: 600;
+}

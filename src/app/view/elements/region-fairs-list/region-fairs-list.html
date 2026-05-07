@@ -1,0 +1,29 @@
+<div class="fires-container">
+    <div *ngIf="!region" class="missatge-inicial">
+        <span class="icona-gran"></span>
+        <p>Selecciona una comarca per veure les seves fires</p>
+    </div>
+
+    <div *ngIf="region">
+        <h2 class="fires-titol">Fires a {{ region }}</h2>
+
+        <div *ngIf="fires.length === 0" class="sense-fires">
+            <p>No hi ha fires registrades en aquesta comarca.</p>
+        </div>
+
+        <ul class="fires-list">
+            <li *ngFor="let fira of fires" class="fira-card">
+                <div class="fira-info">
+                    <h3 class="fira-nom">{{ fira.activityName }}</h3>
+                    <p class="fira-municipi">{{ fira.municipalityName }}</p>
+                    <p class="fira-data">{{ formatarData(fira.date) }}</p>
+                    <p class="fira-organitzador">{{ fira.organizerName }}</p>
+                </div>
+                <button class="btn-preferida" [class.activa]="esPreferida(fira.activityId)"
+                    (click)="togglePreferida(fira)">
+                    {{ esPreferida(fira.activityId) ? 'Preferida' : 'Afegir' }}
+                </button>
+            </li>
+        </ul>
+    </div>
+</div>
